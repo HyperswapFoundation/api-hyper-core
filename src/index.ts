@@ -9,6 +9,8 @@ import { SwapRouter02ExecutorAddress } from './constants'
 import { fillOrderHC } from './utils/fillOrderHC'
 import { getSDK } from './utils/hypercore-sdk-wrapper'
 
+// Router service for intent settlement on Hypercore.
+
 dotenv.config()
 
 // ---- Config ----
