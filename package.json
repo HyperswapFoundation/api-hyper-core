@@ -4,8 +4,10 @@
   "description": "router between hypercore and defi amms",
   "main": "index.js",
   "scripts": {
+    "postinstall": "node scripts/check-updates.js",
     "typechain": "typechain --target ethers-v5 --out-dir src/hypercore/types 'src/hypercore/abis/**/*.json'",
-    "build": "tsc",
+    "build": "node scripts/check-updates.js && tsc",
+    "vercel-build": "node scripts/check-updates.js && tsc",
     "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
     "start": "node dist/index.js"
   },
